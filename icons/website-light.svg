@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="139" height="52" viewBox="0 0 139 52">
+  <title>Website</title>
+  <style>
+    :root { --btn-bg: #0a0a0b; --btn-fg: #ffffff; }
+    rect { fill: var(--btn-bg); }
+    text { font: 600 14px system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: var(--btn-fg); text-anchor: middle; }
+  </style>
+  <rect width="131" height="44"/>
+  <text x="65.5" y="27">Website</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="139" height="52" viewBox="0 0 139 52">
+  <title>Accredible</title>
+  <style>
+    :root { --text: #f4f4f5; --border: rgba(244, 244, 245, 0.12); }
+    rect { fill: none; stroke: var(--border); }
+    path { fill: var(--text); }
+    text { font: 600 14px system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: var(--text); }
+  </style>
+  <rect x="0.5" y="0.5" width="130" height="43"/>
+  <svg x="18" y="14.5" width="15" height="15" viewBox="0 0 256 256"><path fill-rule="evenodd" d="M66 28h190v133a66 66 0 0 1-66 66H0V94a66 66 0 0 1 66-66zM64 95v18h136V95zM182 145a18 18 0 1 0 0 36 18 18 0 0 0 0-36z"/></svg>
+  <text x="41" y="27">Accredible</text>
+</svg>
